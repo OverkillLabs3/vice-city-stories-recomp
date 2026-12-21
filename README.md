@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **This repository is archived and has been superseded.** A much better and more up-to-date Vice City Stories recompilation by another author is maintained at **[gothamor/gta-vcs-recomp](https://github.com/gothamor/gta-vcs-recomp)**, where it gets far more time and attention than this one can. Please use that project instead. This repository will not receive updates or support.
+
 # GTA Vice City Stories for PC
 
 A native Windows and macOS build of **Grand Theft Auto: Vice City Stories** (PSP, Rockstar London,
